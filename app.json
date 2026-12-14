@@ -1,24 +1,39 @@
 {
   "expo": {
-    "name": "ecotrack-mobile",
+    "name": "EcoTrack Mobile",
     "slug": "ecotrack-mobile",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "ios": {
-      "supportsTablet": true
-    },
     "android": {
-      "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      "package": "com.ecotrack.equipox",
+      "versionCode": 1,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ]
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "EcoTrack necesita la cámara para fotografiar el incidente.",
+          "photosPermission": "EcoTrack necesita tus fotos para adjuntar evidencias.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "EcoTrack usa tu ubicación para georreferenciar el reporte."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "9c9a9015-3a31-4af4-ad7a-5fbbbc3ff1ba"
+      }
     }
   }
 }
