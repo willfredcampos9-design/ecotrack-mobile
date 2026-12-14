@@ -19,10 +19,13 @@ App Android para que los brigadistas documenten residuos, vertimientos, poda y r
     eas build -p android --profile preview
 
 ## Capturas (desde el APK instalado)
-Pendiente.
+<img src="capturas/captura1.jpg" width="250" alt="captura1">
+<img src="capturas/captura2.jpg" width="250" alt="captura2">
+<img src="capturas/captura3.jpg" width="250" alt="captura3">
 
 ## Descarga del APK (enlace o QR de EAS)
-Pendiente.
+https://expo.dev/accounts/will_141107/projects/ecotrack-mobile/builds/fd9601ec-7b40-4ec1-8ee0-a89a69e65240
+<img src="capturas/codigoqr.png" width="250" alt="codigoqr">
 
 ## Integrantes
-Pendiente.
+Willfred Enrique Campos Vargas
